@@ -2,6 +2,7 @@
 
 This project performs end-to-end Exploratory Data Analysis on a real-world roller coaster dataset to uncover patterns in coaster speed, height, and introduction trends across years and manufacturers.
 
+
 🛠️ Tools & Libraries
 
 * Python, Pandas, Matplotlib, Seaborn, Scikit-learn
